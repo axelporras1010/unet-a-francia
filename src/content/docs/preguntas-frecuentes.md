@@ -1,10 +1,11 @@
 ---
 title: Preguntas frecuentes
 description: Las dudas que más se repiten entre los estudiantes de la UNET.
-sidebar:
-  order: 7
-  label: Preguntas frecuentes
 ---
+
+### ¿Cuándo empiezo a prepararme?
+
+Lo antes posible. El índice cuenta desde el primer semestre, el francés toma meses y hay documentos que tardan semanas. Mira el calendario en [Prepárate desde ya](/postular/preparacion/).
 
 ### ¿Tengo que hablar francés perfecto?
 
@@ -14,25 +15,25 @@ No. ENSTA pide como mínimo **B1** para el doble diploma, y al llegar hay un mes
 
 Al terminar el **7.º semestre** de la UNET. Las fechas exactas de la convocatoria las fija la UNET cada año.
 
-### ¿Cuánto dinero necesito?
+### ¿Puedo escoger entre París y Brest?
 
-Para la visa debes demostrar **al menos 877,50 € al mes** (monto vigente desde agosto de 2026). ENSTA calcula un costo de vida mínimo de unos **900 € al mes** en Palaiseau. Mira la [calculadora de presupuesto](/guia/costos-y-becas/#arma-tu-presupuesto).
+Indicas tu preferencia de campus, mayor y especialidad en tu carta de motivación. ENSTA asigna según los cupos y las especialidades disponibles. Las opciones están en [Tu postulación](/postular/postulacion/#escoge-campus-mayor-y-especialidad).
+
+### ¿Y si mi familia no puede pagarlo?
+
+No te descartes por eso. Hay becas, préstamos, pasantías pagadas y la opción de un garante, y lo normal es combinarlas. La beca Eiffel cubre casi todo y la postula ENSTA entre sus mejores admitidos, así que tu índice también es tu plan de financiamiento. Mira [Cómo financiarte](/financiar/financiamiento/).
 
 ### ¿Puedo pedir yo mismo la beca Eiffel?
 
-No. **La postula la escuela** entre sus mejores admitidos, antes de que viajes. Por eso tu índice y tu perfil importan tanto.
+No. **La postula la escuela** entre sus mejores admitidos, antes de que viajes.
 
 ### ¿Puedo trabajar mientras estudio?
 
-Sí, hasta **964 horas al año** con tu visa de estudiante. Las pasantías de más de dos meses se pagan por ley. Detalles en [costos y becas](/guia/costos-y-becas/#trabajar-sí-es-posible).
+Sí, hasta **964 horas al año** con tu visa de estudiante. Además, las pasantías del plan de estudios se pagan cuando duran más de dos meses.
 
 ### ¿Dónde voy a vivir?
 
 El primer año, en la **residencia del campus**, que ENSTA garantiza a los estudiantes internacionales de doble diploma.
-
-### ¿Puedo escoger entre París y Brest?
-
-Sí: lo indicas en tu carta de motivación junto con la mayor y la especialidad que te interesan.
 
 ### ¿A quién le pregunto lo que no está aquí?
 

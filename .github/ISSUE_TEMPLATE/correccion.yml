@@ -6,7 +6,7 @@ body:
     id: pagina
     attributes:
       label: ¿En qué página?
-      placeholder: https://axelporras1010.github.io/unet-a-francia/guia/visa/
+      placeholder: https://axelporras1010.github.io/unet-a-francia/financiar/visa/
     validations:
       required: true
   - type: textarea

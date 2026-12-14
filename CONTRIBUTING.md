@@ -21,7 +21,10 @@ La explicación paso a paso para no programadores está en el sitio: [Cómo edit
 src/
 ├── content/docs/          ← todas las páginas del sitio (Markdown / MDX)
 │   ├── index.mdx          ← portada
-│   ├── guia/              ← guía de ENSTA, una página por etapa
+│   ├── postular/          ← prepárate y postula (programa, preparación, postulación, entrevista)
+│   ├── financiar/         ← financiamiento y visa
+│   ├── admitido/          ← primer mes y vida allá
+│   ├── preguntas-frecuentes.md
 │   ├── plantillas/        ← modelos de CV, lettres y otros documentos
 │   │   ├── cv/_plantilla-cv.mdx          ← copia esto para un CV nuevo
 │   │   └── lettres/_plantilla-lettre.mdx ← copia esto para una carta nueva
@@ -38,7 +41,7 @@ astro.config.mjs           ← título, menú lateral y configuración
 - **Una página nueva** es un archivo `.md` o `.mdx` en `src/content/docs/`. Aparece sola en el menú de su carpeta. El orden se controla con `sidebar.order` en el encabezado del archivo.
 - **Los archivos que empiezan con `_`** no se publican: son plantillas para copiar.
 - **En las páginas de plantillas,** el texto entre `[corchetes]` se resalta automáticamente.
-- **Los enlaces internos** se escriben desde la raíz, por ejemplo `/guia/visa/`. El sitio les agrega la carpeta de GitHub Pages solo.
+- **Los enlaces internos** se escriben desde la raíz, por ejemplo `/financiar/visa/`. El sitio les agrega la carpeta de GitHub Pages solo.
 
 Los componentes disponibles en `.mdx` son los de [Starlight](https://starlight.astro.build/components/using-components/) (`Aside`, `Card`, `CardGrid`, `LinkCard`, `Steps`, `Tabs`…) más estos propios:
 

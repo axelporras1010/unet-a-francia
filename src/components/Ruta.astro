@@ -2,7 +2,7 @@
 /**
  * Línea de tiempo de pasos numerados.
  * Uso en un .mdx:
- *   <Ruta pasos={[{ titulo: 'Prepárate', texto: '...', enlace: 'guia/postulacion/' }]} />
+ *   <Ruta pasos={[{ titulo: 'Prepárate', texto: '...', enlace: 'postular/postulacion/' }]} />
  * El enlace es relativo a la raíz del sitio (sin "/" al inicio).
  */
 interface Paso {
@@ -63,13 +63,13 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 		border: 1px solid var(--unet-borde);
 		background: var(--unet-tarjeta);
 		border-radius: var(--unet-radio);
-		border-top: 4px solid var(--unet-rojo);
+		border-top: 4px solid var(--unet-marca);
 	}
 	.numero {
 		font-weight: 800;
 		font-size: 0.85rem;
 		letter-spacing: 0.08em;
-		color: var(--unet-rojo);
+		color: var(--unet-marca);
 	}
 	.cuando {
 		display: inline-block;

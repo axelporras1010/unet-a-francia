@@ -8,7 +8,7 @@ const REPO = 'unet-a-francia';
 const BASE = `/${REPO}`;
 
 /**
- * Permite escribir enlaces como /guia/visa/ en los .md sin preocuparse por la
+ * Permite escribir enlaces como /financiar/visa/ en los .md sin preocuparse por la
  * carpeta del sitio en GitHub Pages: les agrega /unet-a-francia delante.
  */
 function rehypeBaseLinks() {
@@ -28,7 +28,7 @@ function rehypeBaseLinks() {
 				if (needsBase(node.properties?.[attr])) node.properties[attr] = BASE + node.properties[attr];
 			}
 		}
-		// Componentes en .mdx, por ejemplo <LinkCard href="/guia/visa/" />
+		// Componentes en .mdx, por ejemplo <LinkCard href="/financiar/visa/" />
 		if (node.type === 'mdxJsxFlowElement' || node.type === 'mdxJsxTextElement') {
 			for (const attr of node.attributes ?? []) {
 				if ((attr.name === 'href' || attr.name === 'src') && needsBase(attr.value)) {
@@ -109,7 +109,10 @@ export default defineConfig({
 			customCss: ['./src/styles/custom.css'],
 			sidebar: [
 				{ label: 'Inicio', link: '/' },
-				{ label: 'Guía ENSTA', items: [{ autogenerate: { directory: 'guia' } }] },
+				{ label: 'Prepárate y postula', items: [{ autogenerate: { directory: 'postular' } }] },
+				{ label: 'Financiamiento y visa', items: [{ autogenerate: { directory: 'financiar' } }] },
+				{ label: 'Cuando te admitan', items: [{ autogenerate: { directory: 'admitido' } }] },
+				{ label: 'Preguntas frecuentes', link: '/preguntas-frecuentes/' },
 				{
 					label: 'Modelos de CV y lettres',
 					items: [

@@ -1,112 +1,115 @@
 ---
 title: De la UNET a Francia
-description: Guía hecha por estudiantes de la UNET para estudiar en Francia con los dobles diplomas.
+description: Guía hecha por estudiantes de la UNET para prepararte y postular al doble diploma con ENSTA.
 template: splash
 tableOfContents: false
 lastUpdated: false
 editUrl: false
 hero:
   title: De la UNET a Francia
-  tagline: Todo lo que nos hubiera gustado saber antes de postular al doble diploma, contado por estudiantes de la UNET que ya están allá.
+  tagline: Cómo prepararte y postular al doble diploma UNET–ENSTA, contado por estudiantes de la UNET que ya están allá.
   image:
     file: ../../assets/ruta.svg
-    alt: Ruta de San Cristóbal a Francia
+    alt: Esquema del doble diploma, 7 semestres en la UNET y 2 años en ENSTA
   actions:
-    - text: Empieza por aquí
-      link: guia/el-programa/
+    - text: Empieza a prepararte
+      link: postular/preparacion/
       icon: right-arrow
-    - text: Modelos de CV y lettres
+    - text: Modelos de CV y cartas
       link: plantillas/
       variant: secondary
-      icon: document
 ---
 
 import { Aside, Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 import Ruta from '../../components/Ruta.astro';
 import Cifras from '../../components/Cifras.astro';
 
-<Aside type="caution" title="Iniciativa estudiantil, no oficial">
-Este sitio lo escribimos estudiantes. No es una página de la UNET ni de ENSTA. Los montos y requisitos cambian cada año: confírmalos siempre en los enlaces oficiales de cada sección.
+<Aside type="note" title="Iniciativa estudiantil, no oficial">
+Este sitio lo escribimos estudiantes. No es una página de la UNET ni de ENSTA. Los requisitos cambian cada año: confírmalos siempre en las fuentes oficiales que citamos en cada sección.
 </Aside>
 
-## La ruta en seis pasos
+## El programa en cifras
+
+<Cifras
+	items={[
+		{ valor: '4 + 2', etiqueta: '7 semestres en la UNET y 2 años en ENSTA' },
+		{ valor: '2', etiqueta: 'títulos de ingeniero', nota: 'El de ENSTA equivale a un máster' },
+		{ valor: '3', etiqueta: 'mayores para escoger', nota: 'Matemáticas, ciencias digitales, mecánica' },
+		{ valor: '17', etiqueta: 'especializaciones', nota: 'En Paris-Saclay o Brest' },
+	]}
+/>
+
+## Tu ruta hasta Francia
 
 <Ruta
 	pasos={[
 		{
-			cuando: 'Desde ya',
+			cuando: 'Desde los primeros semestres',
+			titulo: 'Infórmate',
+			texto: 'Qué es ENSTA, qué vas a estudiar y en qué campus.',
+			enlace: 'postular/el-programa/',
+		},
+		{
+			cuando: 'Antes del 7.º semestre',
 			titulo: 'Prepárate',
-			texto: 'Cuida tu índice, saca tu certificado de francés y empieza los documentos que tardan semanas.',
-			enlace: 'guia/postulacion/',
+			texto: 'Tu índice, el francés y los documentos que tardan semanas.',
+			enlace: 'postular/preparacion/',
 		},
 		{
 			cuando: '7.º semestre',
 			titulo: 'Postula',
-			texto: 'CV, lettre de motivation y la entrevista en francés e inglés.',
-			enlace: 'guia/postulacion/',
+			texto: 'CV, carta de motivación y tu elección de campus, mayor y especialidad.',
+			enlace: 'postular/postulacion/',
+		},
+		{
+			cuando: '7.º semestre',
+			titulo: 'Entrevista',
+			texto: 'En francés y en inglés, con ejemplos tuyos.',
+			enlace: 'postular/entrevista/',
 		},
 		{
 			cuando: 'Al ser admitido',
-			titulo: 'Financia',
-			texto: 'Beca Eiffel, becas de ENSTA, garante o préstamo: arma tu plan antes de la visa.',
-			enlace: 'guia/costos-y-becas/',
+			titulo: 'Financia y saca la visa',
+			texto: 'Becas, garante, préstamo y el trámite de la visa.',
+			enlace: 'financiar/financiamiento/',
 		},
 		{
-			cuando: 'Antes de viajar',
-			titulo: 'Saca la visa',
-			texto: 'Campus France Venezuela, France-Visas y la cita con todos tus papeles.',
-			enlace: 'guia/visa/',
-		},
-		{
-			cuando: 'Primer mes',
-			titulo: 'Llega',
-			texto: 'Valida tu visa, instálate en la residencia y haz los trámites del primer mes.',
-			enlace: 'guia/llegada/',
-		},
-		{
-			cuando: 'Dos años',
-			titulo: 'Vive Francia',
-			texto: 'Clases intensivas, pasantías pagadas y Europa a un tren de distancia.',
-			enlace: 'guia/vida/',
+			cuando: 'Al llegar',
+			titulo: 'Instálate',
+			texto: 'Los trámites del primer mes y cómo es la vida allá.',
+			enlace: 'admitido/llegada/',
 		},
 	]}
 />
 
-## Las cifras que tienes que conocer
+## Se puede financiar
 
-<Cifras
-	items={[
-		{ valor: '877,50 €', etiqueta: 'al mes que debes demostrar para la visa', nota: 'Desde agosto de 2026' },
-		{ valor: '~1.500 €', etiqueta: 'al año de gastos administrativos en ENSTA', nota: 'No hay matrícula' },
-		{ valor: '550–570 €', etiqueta: 'al mes la residencia en Paris-Saclay', nota: '420 € en Brest' },
-		{ valor: '1.200 €', etiqueta: 'al mes con la beca Eiffel', nota: 'Más pasajes y seguro' },
-	]}
-/>
-
-[Ver todos los costos y las becas →](/guia/costos-y-becas/)
-
-## Qué vas a encontrar
+Venir desde Venezuela no significa pagarlo todo de tu bolsillo. Lo normal es combinar varias vías.
 
 <CardGrid>
-	<Card title="La guía, paso a paso" icon="open-book">
-		Qué es el doble diploma, cómo postular, la visa, cuánto cuesta y cómo es la vida en el campus.
+	<Card title="Beca Eiffel">
+		La postula ENSTA entre sus mejores admitidos. Cubre una mensualidad, pasajes, seguro y los gastos de la escuela durante tus dos años.
 	</Card>
-	<Card title="Modelos reales, sin datos personales" icon="document">
-		CV en francés, inglés y español, lettres de motivation, la carta para la visa, la de beca y la del garante.
+	<Card title="Becas de ENSTA">
+		Por excelencia académica y situación económica. Cada año se otorgan más de 30.
 	</Card>
-	<Card title="Calculadora de presupuesto" icon="random">
-		Pon tus gastos e ingresos del mes y ve si te alcanza y si cumples el mínimo de la visa.
+	<Card title="Pasantías pagadas">
+		El plan de estudios incluye dos pasantías, y las de más de dos meses se pagan por ley.
 	</Card>
-	<Card title="Hecho para durar" icon="pencil">
-		Cualquier estudiante puede corregir o agregar información con el botón «Editar página».
+	<Card title="Garante, préstamo y trabajo">
+		Un garante para la visa, préstamos de bancos franceses y hasta 964 horas de trabajo al año.
 	</Card>
 </CardGrid>
 
-## Empieza por lo que necesitas
+[Ver todas las vías de financiamiento →](/financiar/financiamiento/)
+
+## Modelos reales, sin datos personales
+
+CV y cartas que estudiantes de la UNET usaron para entrar, pedir beca o buscar pasantía. Para ver en la página y descargar en Word.
 
 <CardGrid>
-	<LinkCard title="Quiero saber si me conviene" description="El programa, los dos títulos y lo que se estudia." href="/guia/el-programa/" />
-	<LinkCard title="Voy a postular" description="Índice, idiomas, documentos y entrevista." href="/guia/postulacion/" />
-	<LinkCard title="Ya me admitieron" description="Visa, financiamiento y el primer mes allá." href="/guia/visa/" />
-	<LinkCard title="Quiero aportar" description="Corrige un dato o sube tu CV anonimizado." href="/colabora/como-editar/" />
+	<LinkCard title="Modelos de CV" description="Tres perfiles, en francés, inglés y español." href="/plantillas/" />
+	<LinkCard title="Cartas de motivación" description="Para ENSTA, para la visa y para pedir beca." href="/plantillas/" />
+	<LinkCard title="Preguntas de entrevista" description="26 preguntas reales con ejemplos de respuesta." href="/plantillas/otros/entrevista/" />
+	<LinkCard title="Agrega el tuyo" description="Sube tu CV o tu carta anonimizada para los que vienen." href="/colabora/agregar-cv-o-lettre/" />
 </CardGrid>

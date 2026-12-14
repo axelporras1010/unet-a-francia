@@ -1,16 +1,17 @@
 # De la UNET a Francia
 
-Guía hecha por estudiantes de la UNET para estudiar en Francia con los dobles diplomas: postulación, visa, costos, becas, vida allá y modelos de CV y lettres de motivation.
+Guía hecha por estudiantes de la UNET para prepararse y postular a los dobles diplomas en Francia, empezando por ENSTA: preparación, postulación, entrevista, financiamiento, visa y modelos de CV y lettres de motivation.
 
-**👉 Sitio: https://axelporras1010.github.io/unet-a-francia/**
+**Sitio: https://axelporras1010.github.io/unet-a-francia/**
 
-> Iniciativa estudiantil, no oficial. No es una página de la UNET ni de ENSTA. Los montos y requisitos cambian cada año: confírmalos siempre en las fuentes oficiales.
+> Iniciativa estudiantil, no oficial. No es una página de la UNET ni de ENSTA. Los requisitos y montos cambian cada año: confírmalos siempre en las fuentes oficiales.
 
 ## Qué hay
 
-- **Guía ENSTA:** el programa, la postulación, la visa, costos y becas, el primer mes y la vida allá.
+- **Prepárate y postula:** el programa, qué preparar desde los primeros semestres, la postulación y la entrevista.
+- **Financiamiento y visa:** becas, garante, préstamo, pasantías y el trámite de la visa.
+- **Cuando te admitan:** el primer mes y la vida allá.
 - **Modelos de CV y lettres:** documentos reales de estudiantes de la UNET, sin datos personales, para ver en la página y descargar en Word.
-- **Calculadora de presupuesto** mensual.
 - **Otros convenios:** Arts et Métiers (en construcción).
 
 ## Cómo colaborar
