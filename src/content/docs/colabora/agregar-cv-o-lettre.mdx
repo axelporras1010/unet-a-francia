@@ -1,0 +1,55 @@
+---
+title: Agrega tu CV o tu lettre
+description: Cómo subir un CV o una carta anonimizada para que la usen los que vienen.
+sidebar:
+  order: 2
+  label: Agrega tu CV o tu lettre
+---
+
+import { Aside, Steps, FileTree } from '@astrojs/starlight/components';
+
+Si tu CV o tu carta te sirvió para entrar, para una beca o para conseguir pasantía, súbelo. Cada modelo nuevo ayuda a alguien con un perfil parecido al tuyo.
+
+<Aside type="danger" title="Primero, quita tus datos personales">
+Antes de subir nada, revisa la [lista de privacidad](/colabora/privacidad/). Lo que se sube a GitHub queda en el historial aunque después se borre.
+</Aside>
+
+## Dónde va cada cosa
+
+<FileTree>
+- src/content/docs/plantillas/
+  - cv/
+    - _plantilla-cv.mdx copia este archivo para un CV nuevo
+    - informatica-ciberseguridad.mdx
+    - …
+  - lettres/
+    - _plantilla-lettre.mdx copia este archivo para una carta nueva
+    - …
+  - otros/
+- public/
+  - descargas/ aquí van los .docx o .pdf para descargar
+</FileTree>
+
+Los archivos que empiezan con `_` no se publican: son el punto de partida para copiar.
+
+## Paso a paso desde el navegador
+
+<Steps>
+
+1. **Anonimiza tu documento** en Word o Google Docs, siguiendo la [lista de privacidad](/colabora/privacidad/). Cambia tus datos por texto entre [corchetes], como `[Prénom NOM]` o `[X,XX]/9`.
+
+2. **Exporta una copia en .docx** con un nombre sin espacios ni acentos, por ejemplo `cv-mecanica-fr.docx`.
+
+3. **Súbela** a la carpeta [`public/descargas`](https://github.com/axelporras1010/unet-a-francia/tree/main/public/descargas) con **«Add file» → «Upload files»**.
+
+4. **Crea la página.** Abre [`_plantilla-cv.mdx`](https://github.com/axelporras1010/unet-a-francia/blob/main/src/content/docs/plantillas/cv/_plantilla-cv.mdx) (o la de lettres), copia su contenido, y en la misma carpeta crea un archivo nuevo con **«Add file» → «Create new file»**. Ponle un nombre como `mecanica-industrial.mdx` y pega el contenido.
+
+5. **Llena la página:** el título, el perfil, por qué funciona y el texto del modelo. En `archivo="..."` pon el nombre del .docx que subiste.
+
+6. **Propón el cambio** con **«Commit changes»** → **«Create pull request»**. Quien mantiene la guía lo revisa antes de publicarlo.
+
+</Steps>
+
+<Aside type="tip">
+Si esto se te complica, abre un [issue](https://github.com/axelporras1010/unet-a-francia/issues/new/choose) y adjunta tu documento **ya anonimizado**. Alguien lo sube por ti.
+</Aside>

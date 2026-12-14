@@ -1,0 +1,21 @@
+name: Algo está mal o desactualizado
+description: Avisa de un dato incorrecto, un enlace roto o información vieja.
+labels: [corrección]
+body:
+  - type: input
+    id: pagina
+    attributes:
+      label: ¿En qué página?
+      placeholder: https://axelporras1010.github.io/unet-a-francia/guia/visa/
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: ¿Qué está mal y cuál es el dato correcto?
+    validations:
+      required: true
+  - type: input
+    id: fuente
+    attributes:
+      label: Fuente oficial (si la tienes)

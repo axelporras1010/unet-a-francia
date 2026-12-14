@@ -1,0 +1,21 @@
+name: Tengo una pregunta
+description: Pregunta algo que no está en la guía. Alguien que ya está en Francia te responde.
+labels: [pregunta]
+body:
+  - type: textarea
+    id: pregunta
+    attributes:
+      label: Tu pregunta
+      description: No incluyas datos personales (cédula, teléfono, notas exactas…). Este espacio es público.
+    validations:
+      required: true
+  - type: dropdown
+    id: etapa
+    attributes:
+      label: ¿En qué etapa estás?
+      options:
+        - Pensando en postular
+        - Postulando
+        - Admitido, preparando la visa
+        - Ya en Francia
+        - Otra

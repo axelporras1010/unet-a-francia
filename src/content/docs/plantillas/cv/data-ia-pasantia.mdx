@@ -1,0 +1,85 @@
+---
+title: CV · Pasantía en data e IA (ya en Francia)
+description: Modelo de CV en francés para buscar la pasantía de fin de estudios (stage) cuando ya estás en ENSTA.
+sidebar:
+  label: Pasantía en data e IA
+  order: 3
+---
+
+import { Aside, Tabs, TabItem } from '@astrojs/starlight/components';
+import Descarga from '../../../../components/Descarga.astro';
+
+**Perfil:** estudiante de doble diploma que ya está en ENSTA y busca su pasantía de fin de estudios (*stage de fin d'études*) en data, IA o machine learning. Úsalo cuando ya estés en Francia: el formato de un CV para empresas francesas es distinto al de la postulación.
+
+## Por qué funciona
+
+- La primera línea dice exactamente qué busca: tipo de stage, duración, fecha de inicio y lugar.
+- Aclara «titre de séjour OK»: le quita una duda a la empresa sobre tu permiso de residencia.
+- Cada experiencia y proyecto sigue el esquema Contexte / Actions / Résultats.
+- Los resultados llevan números concretos: porcentajes, volúmenes de datos, métricas del modelo.
+- Cabe en una página: en Francia es lo esperado para un estudiante.
+
+<Aside type="tip" title="Cómo usarlo">
+Todo lo que está entre [corchetes] es lo que tienes que cambiar por tus datos. Descarga el Word, adáptalo a tu historia y no copies frases que no sean verdad para ti: en la entrevista te van a preguntar por todo lo que pongas.
+</Aside>
+
+## El modelo
+
+<Descarga archivo="cv-data-ia-stage-fr.docx" texto="Descargar en Word (.docx)" />
+
+<div class="plantilla">
+
+**[Prénom NOM]** – Email : [votre e-mail ENSTA] – Mobile : [+33 X XX XX XX XX]
+
+Élève-ingénieur ENSTA – [Data Engineering, IA & Entrepreneuriat]\
+Double diplôme ENSTA (IP Paris) & UNET – [Paris / Île-de-France] (titre de séjour OK)\
+LinkedIn : [linkedin.com/in/votre-profil] • GitHub : [github.com/votre-profil]
+
+**Stage de fin d'études de 6 mois en [startup] ([Data, AI ou ML Engineer]), dès [mois AAAA] – [Paris / Île-de-France].**
+
+#### Formation
+
+- **ENSTA – Institut Polytechnique de Paris** – Palaiseau, France – [AAAA] – [AAAA]
+    - Diplôme d'Ingénieur (M2) – Spécialisation [Intelligence Artificielle], profil [Entrepreneuriat & Intrapreneuriat]
+- **Universidad Nacional Experimental del Táchira (UNET)** – San Cristóbal, Venezuela – [AAAA] – [AAAA]
+    - Ingénierie en informatique – double diplôme avec l'ENSTA • Distinction : Tableau d'honneur [AAAA]
+
+#### Expériences professionnelles
+
+- **[Laboratoire de recherche] (Stagiaire Data Engineering & NLP – Python, Pydantic, DuckDB)** – [Ville], France – [mois AAAA] – [mois AAAA]
+    - **Contexte :** conception de ressources de données traçables pour la décision assistée par IA.
+    - **Actions :** pipelines d'acquisition et de normalisation (API, Parquet, Pydantic) ; corpus de [N] sources. [N] extracteurs à base de règles sur [N] documents. Validation experte ([N] annotateurs) et mesure de l'accord inter-annotateurs. Recherche dense pour retrouver les documents pertinents.
+    - **Résultats :** rappel observé de [XX] % sur l'échantillon revu par les experts ; régénération exacte des tables finales à partir d'entrées figées.
+- **[Entreprise] (Développeur Full Stack & Cloud – GCP, Firestore, CI/CD)** – [Ville], Venezuela – [mois AAAA] – [mois AAAA]
+    - **Contexte :** pleine autonomie dès le premier jour sur une application client ([secteur]), avec un outil appris seul.
+    - **Actions :** choix techniques et développement complet à partir de la maquette fournie ; architecture cloud NoSQL et livraisons automatisées via CI/CD.
+    - **Résultats :** application livrée de zéro jusqu'à la phase finale de tests.
+- **[Entreprise] (Cofondateur & responsable des opérations)** – [Ville], Venezuela – [AAAA] – [AAAA]
+    - **Contexte :** entreprise [d'importation] cofondée et pilotée de bout en bout (achats, négociation, logistique, livraison).
+    - **Actions :** analyse des données logistiques et financières, suivi des KPI pour optimiser marges, coûts et exécution terrain.
+
+#### Projets techniques
+
+- **[Nom du projet] – Copilote LLM et ETL défensif (Python, Pydantic, LLM, RAG)** – [mois AAAA]
+    - **Contexte :** projet individuel (test technique) : rendre des flux JSON hétérogènes exploitables par un LLM.
+    - **Actions :** copilote LLM à sorties JSON strictes validées par Pydantic, couche RAG et pipeline défensif (Parquet / JSONL, contrat de données, journal de décisions).
+    - **Résultats :** [N] observations valides sur [N], avec contrôles qualité automatisés.
+- **Analyse de sentiments – LLM few-shot ou BERT + LoRA ? (PyTorch, PEFT/LoRA)** – [mois AAAA] – [lien GitHub]
+    - **Actions :** en équipe de [3] : baselines (TF-IDF), MLP, LLM few-shot et BERT + LoRA.
+    - **Résultats :** BERT + LoRA : macro-F1 [0,XX], contre [0,XX] pour le meilleur modèle classique.
+
+#### Entrepreneuriat & certifications
+
+- **Entrepreneurship Certificate – École Polytechnique** ([AAAA–AAAA]) : projet d'équipe [nom] ([secteur]) pour [problème que vous résolvez].
+- **Projet [nom] – ENSTA** ([AAAA–AAAA]) : étude terrain et développement d'une démo pour [problème].
+
+#### Compétences & langues
+
+- **Data Engineering & IA :** Python, SQL, Pandas, NumPy, Pydantic, Parquet, DuckDB, ETL, qualité et contrats de données, Scikit-learn, PyTorch, Transformers, PEFT/LoRA
+- **NLP & LLM :** extraction d'information, RAG, sorties structurées, recherche dense, annotation
+- **Cloud, dev & performance :** Git, Docker, CI/CD, Google Cloud (GCP), Firestore, C++, OpenMP, MPI
+- **Langues :** espagnol (natif) • français ([courant, B2]) • anglais ([B1, en progression vers B2])
+- **Atouts :** autonomie de bout en bout, esprit entrepreneurial, négociation, gestion des opérations
+
+</div>
+

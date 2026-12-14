@@ -1,0 +1,206 @@
+---
+/**
+ * Calculadora de presupuesto mensual. Los valores por defecto son un EJEMPLO
+ * que suma el costo de vida mínimo que indica ENSTA para Palaiseau (~900 €/mes).
+ * Para cambiar los valores por defecto, edita las listas de abajo.
+ */
+const gastos = [
+	{ id: 'residencia', etiqueta: 'Residencia', valor: 570 },
+	{ id: 'comida', etiqueta: 'Comida', valor: 220 },
+	{ id: 'transporte', etiqueta: 'Transporte', valor: 30 },
+	{ id: 'telefono', etiqueta: 'Teléfono e internet', valor: 15 },
+	{ id: 'otros', etiqueta: 'Otros (ropa, ocio, imprevistos)', valor: 65 },
+];
+const ingresos = [
+	{ id: 'familia', etiqueta: 'Ayuda familiar o garante', valor: 0 },
+	{ id: 'beca', etiqueta: 'Beca', valor: 0 },
+	{ id: 'trabajo', etiqueta: 'Trabajo o pasantía', valor: 0 },
+	{ id: 'prestamo', etiqueta: 'Préstamo (cuota mensual)', valor: 0 },
+];
+const MINIMO_VISA = 877.5;
+---
+
+<div class="presupuesto not-content" data-minimo={MINIMO_VISA}>
+	<div class="columnas">
+		<fieldset>
+			<legend>Gastos al mes</legend>
+			{
+				gastos.map((g) => (
+					<label>
+						<span>{g.etiqueta}</span>
+						<span class="entrada">
+							<input type="number" min="0" step="5" value={g.valor} data-tipo="gasto" />
+							<span class="euro">€</span>
+						</span>
+					</label>
+				))
+			}
+		</fieldset>
+		<fieldset>
+			<legend>Ingresos al mes</legend>
+			{
+				ingresos.map((g) => (
+					<label>
+						<span>{g.etiqueta}</span>
+						<span class="entrada">
+							<input type="number" min="0" step="5" value={g.valor} data-tipo="ingreso" />
+							<span class="euro">€</span>
+						</span>
+					</label>
+				))
+			}
+		</fieldset>
+	</div>
+
+	<div class="resultados">
+		<div class="resultado">
+			<span class="titulo">Gastas</span>
+			<span class="monto" data-salida="gastos">0 €</span>
+		</div>
+		<div class="resultado">
+			<span class="titulo">Recibes</span>
+			<span class="monto" data-salida="ingresos">0 €</span>
+		</div>
+		<div class="resultado">
+			<span class="titulo">Balance</span>
+			<span class="monto" data-salida="balance">0 €</span>
+		</div>
+	</div>
+	<p class="mensaje" data-salida="mensaje"></p>
+</div>
+
+<script>
+	const formato = new Intl.NumberFormat('es-VE', { maximumFractionDigits: 2 });
+
+	document.querySelectorAll<HTMLElement>('.presupuesto').forEach((caja) => {
+		const minimo = Number(caja.dataset.minimo);
+		const entradas = caja.querySelectorAll<HTMLInputElement>('input');
+		const salida = (nombre: string) =>
+			caja.querySelector<HTMLElement>(`[data-salida="${nombre}"]`)!;
+
+		const calcular = () => {
+			let gastos = 0;
+			let ingresos = 0;
+			entradas.forEach((e) => {
+				const v = Number(e.value) || 0;
+				if (e.dataset.tipo === 'gasto') gastos += v;
+				else ingresos += v;
+			});
+			const balance = ingresos - gastos;
+			salida('gastos').textContent = `${formato.format(gastos)} €`;
+			salida('ingresos').textContent = `${formato.format(ingresos)} €`;
+			const b = salida('balance');
+			b.textContent = `${balance >= 0 ? '+' : ''}${formato.format(balance)} €`;
+			b.classList.toggle('negativo', balance < 0);
+
+			const partes: string[] = [];
+			if (ingresos === 0) {
+				partes.push('Agrega tus ingresos para ver si te alcanza.');
+			} else if (balance < 0) {
+				partes.push(`Te faltan ${formato.format(-balance)} € al mes.`);
+			} else {
+				partes.push('Con esto cubres tus gastos del mes.');
+			}
+			if (ingresos > 0 && ingresos < minimo) {
+				partes.push(
+					`Ojo: para la visa debes demostrar al menos ${formato.format(minimo)} € al mes de recursos.`,
+				);
+			}
+			salida('mensaje').textContent = partes.join(' ');
+		};
+
+		entradas.forEach((e) => e.addEventListener('input', calcular));
+		calcular();
+	});
+</script>
+
+<style>
+	.presupuesto {
+		border: 1px solid var(--unet-borde);
+		background: var(--unet-tarjeta);
+		border-radius: var(--unet-radio);
+		padding: 1.25rem;
+		margin: 1.5rem 0;
+	}
+	.columnas {
+		display: grid;
+		gap: 1.25rem;
+		grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+	}
+	fieldset {
+		border: 0;
+		padding: 0;
+		margin: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 0.6rem;
+	}
+	legend {
+		font-weight: 700;
+		color: var(--sl-color-white);
+		margin-bottom: 0.5rem;
+	}
+	label {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		gap: 0.75rem;
+		font-size: 0.92rem;
+		color: var(--sl-color-gray-2);
+	}
+	.entrada {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.35rem;
+	}
+	input {
+		width: 6rem;
+		padding: 0.35rem 0.5rem;
+		border-radius: 0.5rem;
+		border: 1px solid var(--unet-borde);
+		background: var(--sl-color-black);
+		color: var(--sl-color-white);
+		font: inherit;
+		text-align: right;
+	}
+	.euro {
+		color: var(--sl-color-gray-3);
+	}
+	.resultados {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 0.75rem;
+		margin-top: 1.25rem;
+	}
+	.resultado {
+		display: flex;
+		flex-direction: column;
+		padding: 0.75rem 1rem;
+		border-radius: 0.75rem;
+		background: var(--sl-color-accent-low);
+	}
+	.titulo {
+		font-size: 0.8rem;
+		color: var(--sl-color-gray-3);
+		text-transform: uppercase;
+		letter-spacing: 0.06em;
+	}
+	.monto {
+		font-size: 1.4rem;
+		font-weight: 800;
+		color: var(--sl-color-white);
+	}
+	.monto.negativo {
+		color: var(--unet-rojo);
+	}
+	.mensaje {
+		margin: 1rem 0 0;
+		font-size: 0.92rem;
+		color: var(--sl-color-gray-2);
+	}
+	@media (max-width: 30rem) {
+		.resultados {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>

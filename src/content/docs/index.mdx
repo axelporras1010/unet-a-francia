@@ -1,0 +1,112 @@
+---
+title: De la UNET a Francia
+description: Guía hecha por estudiantes de la UNET para estudiar en Francia con los dobles diplomas.
+template: splash
+tableOfContents: false
+lastUpdated: false
+editUrl: false
+hero:
+  title: De la UNET a Francia
+  tagline: Todo lo que nos hubiera gustado saber antes de postular al doble diploma, contado por estudiantes de la UNET que ya están allá.
+  image:
+    file: ../../assets/ruta.svg
+    alt: Ruta de San Cristóbal a Francia
+  actions:
+    - text: Empieza por aquí
+      link: guia/el-programa/
+      icon: right-arrow
+    - text: Modelos de CV y lettres
+      link: plantillas/
+      variant: secondary
+      icon: document
+---
+
+import { Aside, Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import Ruta from '../../components/Ruta.astro';
+import Cifras from '../../components/Cifras.astro';
+
+<Aside type="caution" title="Iniciativa estudiantil, no oficial">
+Este sitio lo escribimos estudiantes. No es una página de la UNET ni de ENSTA. Los montos y requisitos cambian cada año: confírmalos siempre en los enlaces oficiales de cada sección.
+</Aside>
+
+## La ruta en seis pasos
+
+<Ruta
+	pasos={[
+		{
+			cuando: 'Desde ya',
+			titulo: 'Prepárate',
+			texto: 'Cuida tu índice, saca tu certificado de francés y empieza los documentos que tardan semanas.',
+			enlace: 'guia/postulacion/',
+		},
+		{
+			cuando: '7.º semestre',
+			titulo: 'Postula',
+			texto: 'CV, lettre de motivation y la entrevista en francés e inglés.',
+			enlace: 'guia/postulacion/',
+		},
+		{
+			cuando: 'Al ser admitido',
+			titulo: 'Financia',
+			texto: 'Beca Eiffel, becas de ENSTA, garante o préstamo: arma tu plan antes de la visa.',
+			enlace: 'guia/costos-y-becas/',
+		},
+		{
+			cuando: 'Antes de viajar',
+			titulo: 'Saca la visa',
+			texto: 'Campus France Venezuela, France-Visas y la cita con todos tus papeles.',
+			enlace: 'guia/visa/',
+		},
+		{
+			cuando: 'Primer mes',
+			titulo: 'Llega',
+			texto: 'Valida tu visa, instálate en la residencia y haz los trámites del primer mes.',
+			enlace: 'guia/llegada/',
+		},
+		{
+			cuando: 'Dos años',
+			titulo: 'Vive Francia',
+			texto: 'Clases intensivas, pasantías pagadas y Europa a un tren de distancia.',
+			enlace: 'guia/vida/',
+		},
+	]}
+/>
+
+## Las cifras que tienes que conocer
+
+<Cifras
+	items={[
+		{ valor: '877,50 €', etiqueta: 'al mes que debes demostrar para la visa', nota: 'Desde agosto de 2026' },
+		{ valor: '~1.500 €', etiqueta: 'al año de gastos administrativos en ENSTA', nota: 'No hay matrícula' },
+		{ valor: '550–570 €', etiqueta: 'al mes la residencia en Paris-Saclay', nota: '420 € en Brest' },
+		{ valor: '1.200 €', etiqueta: 'al mes con la beca Eiffel', nota: 'Más pasajes y seguro' },
+	]}
+/>
+
+[Ver todos los costos y las becas →](/guia/costos-y-becas/)
+
+## Qué vas a encontrar
+
+<CardGrid>
+	<Card title="La guía, paso a paso" icon="open-book">
+		Qué es el doble diploma, cómo postular, la visa, cuánto cuesta y cómo es la vida en el campus.
+	</Card>
+	<Card title="Modelos reales, sin datos personales" icon="document">
+		CV en francés, inglés y español, lettres de motivation, la carta para la visa, la de beca y la del garante.
+	</Card>
+	<Card title="Calculadora de presupuesto" icon="random">
+		Pon tus gastos e ingresos del mes y ve si te alcanza y si cumples el mínimo de la visa.
+	</Card>
+	<Card title="Hecho para durar" icon="pencil">
+		Cualquier estudiante puede corregir o agregar información con el botón «Editar página».
+	</Card>
+</CardGrid>
+
+## Empieza por lo que necesitas
+
+<CardGrid>
+	<LinkCard title="Quiero saber si me conviene" description="El programa, los dos títulos y lo que se estudia." href="/guia/el-programa/" />
+	<LinkCard title="Voy a postular" description="Índice, idiomas, documentos y entrevista." href="/guia/postulacion/" />
+	<LinkCard title="Ya me admitieron" description="Visa, financiamiento y el primer mes allá." href="/guia/visa/" />
+	<LinkCard title="Quiero aportar" description="Corrige un dato o sube tu CV anonimizado." href="/colabora/como-editar/" />
+</CardGrid>

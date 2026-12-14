@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" fill="none" role="img" aria-label="Ruta de San Cristóbal a París">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d2a4a"/>
+      <stop offset="1" stop-color="#071a2f"/>
+    </linearGradient>
+    <linearGradient id="arc" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#d83a45"/>
+      <stop offset="1" stop-color="#5b9be0"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="620" height="420" rx="36" fill="url(#bg)"/>
+  <!-- cuadrícula suave -->
+  <g stroke="#173f6b" stroke-width="1" opacity=".55">
+    <path d="M10 110H630M10 210H630M10 310H630"/>
+    <path d="M130 10V430M260 10V430M390 10V430M520 10V430"/>
+  </g>
+  <!-- arco del viaje -->
+  <path d="M120 340 C 170 120, 420 60, 520 140" stroke="url(#arc)" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <!-- avión -->
+  <g transform="translate(330 92) rotate(8)">
+    <path d="M-26 0 L 26 -2 L 34 0 L 26 2 Z" fill="#ffffff"/>
+    <path d="M-2 -1 L 10 -22 L 16 -22 L 10 -1 Z" fill="#cfdced"/>
+    <path d="M-2 1 L 10 22 L 16 22 L 10 1 Z" fill="#cfdced"/>
+    <path d="M-24 -1 L -18 -12 L -14 -12 L -16 -1 Z" fill="#cfdced"/>
+  </g>
+  <!-- San Cristóbal -->
+  <circle cx="120" cy="340" r="34" fill="#d83a45" opacity=".18"/>
+  <circle cx="120" cy="340" r="16" fill="#d83a45"/>
+  <text x="120" y="398" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#ffffff">San Cristóbal</text>
+  <text x="120" y="420" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#8fa3ba">UNET</text>
+  <!-- Francia -->
+  <circle cx="520" cy="140" r="34" fill="#5b9be0" opacity=".2"/>
+  <circle cx="520" cy="140" r="16" fill="#5b9be0"/>
+  <text x="520" y="198" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Francia</text>
+  <text x="520" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#8fa3ba">Doble diploma</text>
+  <!-- birrete -->
+  <g transform="translate(520 70)">
+    <path d="M-30 0 L 0 -14 L 30 0 L 0 14 Z" fill="#ffffff"/>
+    <path d="M-18 6 V 18 C -10 26, 10 26, 18 18 V 6 L 0 14 Z" fill="#cfdced"/>
+    <path d="M26 2 V 20" stroke="#d83a45" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

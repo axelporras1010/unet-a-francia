@@ -1,0 +1,60 @@
+---
+/**
+ * Fila de cifras destacadas.
+ * Uso: <Cifras items={[{ valor: '877,50 €', etiqueta: 'al mes para la visa', nota: 'Desde agosto 2026' }]} />
+ */
+interface Cifra {
+	valor: string;
+	etiqueta: string;
+	nota?: string;
+}
+interface Props {
+	items: Cifra[];
+}
+const { items } = Astro.props;
+---
+
+<div class="cifras not-content">
+	{
+		items.map((c) => (
+			<div class="cifra">
+				<span class="valor">{c.valor}</span>
+				<span class="etiqueta">{c.etiqueta}</span>
+				{c.nota && <span class="nota">{c.nota}</span>}
+			</div>
+		))
+	}
+</div>
+
+<style>
+	.cifras {
+		display: grid;
+		gap: 1rem;
+		grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+		margin: 1.5rem 0;
+	}
+	.cifra {
+		display: flex;
+		flex-direction: column;
+		gap: 0.25rem;
+		padding: 1.25rem;
+		border-radius: var(--unet-radio);
+		border: 1px solid var(--unet-borde);
+		background: var(--unet-tarjeta);
+	}
+	.valor {
+		font-size: 1.9rem;
+		font-weight: 800;
+		line-height: 1.1;
+		color: var(--sl-color-white);
+		letter-spacing: -0.02em;
+	}
+	.etiqueta {
+		font-size: 0.95rem;
+		color: var(--sl-color-gray-2);
+	}
+	.nota {
+		font-size: 0.78rem;
+		color: var(--sl-color-gray-3);
+	}
+</style>

@@ -1,0 +1,101 @@
+---
+/**
+ * Línea de tiempo de pasos numerados.
+ * Uso en un .mdx:
+ *   <Ruta pasos={[{ titulo: 'Prepárate', texto: '...', enlace: 'guia/postulacion/' }]} />
+ * El enlace es relativo a la raíz del sitio (sin "/" al inicio).
+ */
+interface Paso {
+	titulo: string;
+	texto: string;
+	cuando?: string;
+	enlace?: string;
+}
+interface Props {
+	pasos: Paso[];
+}
+const { pasos } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+
+<ol class="ruta not-content">
+	{
+		pasos.map((paso, i) => (
+			<li class="paso">
+				<span class="numero">{String(i + 1).padStart(2, '0')}</span>
+				<div class="cuerpo">
+					{paso.cuando && <span class="cuando">{paso.cuando}</span>}
+					<h3>
+						{paso.enlace ? <a href={base + paso.enlace}>{paso.titulo}</a> : paso.titulo}
+					</h3>
+					<p>{paso.texto}</p>
+				</div>
+			</li>
+		))
+	}
+</ol>
+
+<style>
+	.ruta {
+		list-style: none;
+		padding: 0;
+		margin: 1.5rem 0;
+		display: grid;
+		gap: 1rem;
+		grid-template-columns: repeat(3, 1fr);
+	}
+	@media (max-width: 60rem) {
+		.ruta {
+			grid-template-columns: repeat(2, 1fr);
+		}
+	}
+	@media (max-width: 36rem) {
+		.ruta {
+			grid-template-columns: 1fr;
+		}
+	}
+	.paso {
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		gap: 0.6rem;
+		padding: 1.25rem;
+		border: 1px solid var(--unet-borde);
+		background: var(--unet-tarjeta);
+		border-radius: var(--unet-radio);
+		border-top: 4px solid var(--unet-rojo);
+	}
+	.numero {
+		font-weight: 800;
+		font-size: 0.85rem;
+		letter-spacing: 0.08em;
+		color: var(--unet-rojo);
+	}
+	.cuando {
+		display: inline-block;
+		font-size: 0.75rem;
+		text-transform: uppercase;
+		letter-spacing: 0.06em;
+		color: var(--sl-color-gray-3);
+		margin-bottom: 0.25rem;
+	}
+	h3 {
+		margin: 0;
+		font-size: 1.1rem;
+		color: var(--sl-color-white);
+	}
+	h3 a {
+		color: inherit;
+		text-decoration: none;
+	}
+	h3 a:hover {
+		color: var(--sl-color-accent-high);
+		text-decoration: underline;
+	}
+	p {
+		margin: 0.35rem 0 0;
+		font-size: 0.92rem;
+		color: var(--sl-color-gray-2);
+		line-height: 1.5;
+	}
+</style>

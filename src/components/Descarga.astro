@@ -1,0 +1,20 @@
+---
+/**
+ * Botón para descargar un archivo de la carpeta public/descargas/.
+ * Uso: <Descarga archivo="cv-informatica-fr.docx" texto="Descargar en Word" />
+ */
+import { LinkButton } from '@astrojs/starlight/components';
+
+interface Props {
+	archivo: string;
+	texto?: string;
+	variante?: 'primary' | 'secondary' | 'minimal';
+}
+const { archivo, texto = 'Descargar en Word (.docx)', variante = 'primary' } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const href = `${base}descargas/${archivo}`;
+---
+
+<LinkButton href={href} variant={variante} icon="download" iconPlacement="start" download>
+	{texto}
+</LinkButton>

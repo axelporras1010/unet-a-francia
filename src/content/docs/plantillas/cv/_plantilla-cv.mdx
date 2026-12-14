@@ -1,0 +1,65 @@
+---
+# Copia este archivo en la misma carpeta con un nombre nuevo, sin "_" al inicio.
+# Ejemplo: mecanica-industrial.mdx
+title: CV · [Perfil, por ejemplo Mecánica e industrial]
+description: Modelo de CV en [idioma] para [para qué sirve].
+sidebar:
+  label: '[Perfil corto]'
+  order: 10
+---
+
+import { Aside, Tabs, TabItem } from '@astrojs/starlight/components';
+import Descarga from '../../../../components/Descarga.astro';
+
+**Perfil:** [Describe el perfil en una o dos frases: carrera, intereses, experiencia. Con este CV se postuló a [escuela] en [año].]
+
+## Por qué funciona
+
+- [Qué hace bien este CV, punto 1.]
+- [Punto 2.]
+- [Punto 3.]
+
+<Aside type="tip" title="Cómo usarlo">
+Todo lo que está entre [corchetes] es lo que tienes que cambiar por tus datos. Descarga el Word, adáptalo a tu historia y no copies frases que no sean verdad para ti: en la entrevista te van a preguntar por todo lo que pongas.
+</Aside>
+
+## El modelo
+
+{/* Pon aquí el nombre del archivo que subiste a public/descargas/ */}
+<Descarga archivo="[nombre-del-archivo].docx" texto="Descargar en Word (.docx)" />
+
+<div class="plantilla">
+
+**[Prénom NOM]**
+
+[Ville], Venezuela | [+58 XXX XXX XXXX] | [votre e-mail]
+
+[Résumé de deux ou trois lignes.]
+
+#### Formation académique
+
+- **[Diplôme]** ([AAAA] – présent) – [Université]
+
+#### Expérience professionnelle
+
+- **[Poste] – [Entreprise]** ([AAAA] – [AAAA])
+    - [Ce que vous avez fait, avec un verbe d'action.]
+
+#### Compétences
+
+- **[Catégorie] :** [compétences]
+
+</div>
+
+{/*
+  ¿Tienes versiones en varios idiomas? Usa pestañas:
+
+  <Tabs>
+  <TabItem label="Français">
+  ...modelo en francés...
+  </TabItem>
+  <TabItem label="English">
+  ...modelo en inglés...
+  </TabItem>
+  </Tabs>
+*/}
